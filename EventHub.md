@@ -54,4 +54,4 @@ For more information, please refer to the [API Documentation](https://eventhub-w
 
 The backend is deployed on a cloud platform 'heroku' to ensure scalability, availability, and reliability. The deployment process involves setting up the necessary infrastructure and configuring environment variables.
 
-Our deployed backend is hosted on the following link : [https://eventhub-backend.herokuapp.com](https://eventhub-backend.herokuapp.com)
+Our deployed backend is hosted on the following link : [https://app.evenhub.online/](https://app.evenhub.online/)
