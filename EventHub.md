@@ -52,6 +52,6 @@ For more information, please refer to the [API Documentation](https://eventhub-w
 
 ## Deployment
 
-The backend is deployed on a cloud platform 'heroku' to ensure scalability, availability, and reliability. The deployment process involves setting up the necessary infrastructure and configuring environment variables.
+The backend is deployed on a cloud platform 'Heroku' to ensure scalability, availability, and reliability. The deployment process involves setting up the necessary infrastructure and configuring environment variables. The backend was then deployed to a custom domain name to ensure cookie setting (it was not possible using heroku domain name '*.herokuapp.com' because it is included in the Mozilla Foundation’s Public Suffix List).
 
 Our deployed backend is hosted on the following link : [https://app.evenhub.online/](https://app.evenhub.online/)
